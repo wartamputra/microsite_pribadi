@@ -1,26 +1,26 @@
-# 🚀 Nama Proyek Anda
+# 💰 Aplikasi TabunganKu
 
-Selamat datang di repositori saya! Proyek ini adalah situs web statis yang saya buat untuk [tuliskan tujuan proyek, misal: portofolio pribadi / tugas sekolah].
+**TabunganKu** adalah proyek website sederhana yang dirancang sebagai antarmuka sistem manajemen tabungan siswa. Proyek ini menunjukkan kemampuan dalam membangun formulir login yang bersih dan fungsional.
 
-## 🌐 Demo Langsung
-Anda dapat melihat situs web yang sudah online di sini: 
-👉 **[https://username-anda.github.io/nama-repo/](https://username-anda.github.io/nama-repo/)**
+## 🌐 Demo Live
+Anda dapat mengakses website ini secara langsung melalui GitHub Pages:
+👉 **[https://wartam-mjng.github.io/microsite_pribadi/](https://wartam-mjng.github.io/microsite_pribadi/)**
 
 ## ✨ Fitur Utama
-* **Multi-halaman:** Terdiri dari halaman Home, Tentang, dan Kontak.
-* **Desain Responsif:** Tampilan optimal baik di HP maupun di komputer.
-* **Gratis Selamanya:** Dihosting menggunakan layanan **GitHub Pages**.
+* **Pilih Kelas:** Menu dropdown untuk memuat data kelas secara dinamis.
+* **Nama Pengguna/Siswa:** Pencarian nama siswa berdasarkan kelas yang dipilih.
+* **Keamanan:** Input password untuk memvalidasi akses pengguna.
+* **Responsif:** Tampilan antarmuka yang modern dan nyaman dilihat di berbagai perangkat.
 
 ## 🛠️ Teknologi yang Digunakan
-* **HTML5:** Untuk struktur konten.
-* **CSS3:** Untuk desain dan tata letak.
-* **JavaScript (opsional):** Untuk interaktivitas.
+* **HTML5:** Digunakan untuk struktur dasar form login.
+* **CSS3:** Memberikan gaya tampilan (UI) yang minimalis dengan aksen warna ungu lembut.
+* **GitHub Pages:** Digunakan sebagai media hosting gratis selamanya.
 
-## 📁 Struktur Folder
-- `index.html` -> Halaman Utama
-- `tentang.html` -> Profil singkat
-- `kontak.html` -> Informasi komunikasi
-- `style.css` -> File desain utama
+## 📂 Struktur Repositori
+- `index.html` : Halaman login utama.
+- `style.css` : File untuk mengatur tata letak dan desain.
+- `assets/` : Folder untuk menyimpan gambar atau ikon pendukung.
 
 ---
-Dibuat dengan ❤️ oleh [Nama Anda]
+Dibuat oleh [Wartam] 🚀
